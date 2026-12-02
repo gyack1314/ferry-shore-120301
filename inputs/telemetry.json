@@ -77,7 +77,7 @@
       "type": "battery-limit",
       "payload": {
         "kw": [
-          92,
+          97,
           102
         ],
         "at": 137
