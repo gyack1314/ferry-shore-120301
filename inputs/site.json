@@ -1,0 +1,102 @@
+{
+  "berths": {
+    "A": {
+      "feeder": "F",
+      "path": [
+        "A",
+        "loan"
+      ]
+    },
+    "B": {
+      "feeder": "F",
+      "path": [
+        "B",
+        "loan"
+      ]
+    },
+    "C": {
+      "feeder": "G",
+      "path": [
+        "C",
+        "ramp"
+      ]
+    }
+  },
+  "cabinets": {
+    "X": {
+      "modes": [
+        "50Hz",
+        "60Hz"
+      ],
+      "kw": 68,
+      "moveS": [
+        14,
+        19
+      ],
+      "switchS": 12,
+      "located": "A"
+    },
+    "Y": {
+      "modes": [
+        "50Hz"
+      ],
+      "kw": 55,
+      "moveS": [
+        10,
+        15
+      ],
+      "switchS": 8,
+      "located": "A"
+    },
+    "Z": {
+      "modes": [
+        "60Hz"
+      ],
+      "kw": 52,
+      "moveS": [
+        11,
+        16
+      ],
+      "switchS": 10,
+      "located": "C"
+    }
+  },
+  "grids": {
+    "F": {
+      "batteryMaxKw": 102,
+      "startupOverlapS": 8,
+      "maxInrushKw": 112
+    },
+    "G": {
+      "batteryMaxKw": 54,
+      "startupOverlapS": 7,
+      "maxInrushKw": 60
+    }
+  },
+  "visits": {
+    "K7": {
+      "preferred": "A",
+      "hz": "50Hz",
+      "kw": 48,
+      "earliest": 79,
+      "until": 268,
+      "canSelfS": 36
+    },
+    "K8": {
+      "preferred": "B",
+      "hz": "60Hz",
+      "kw": 58,
+      "earliest": 161,
+      "until": 311,
+      "canSelfS": 0
+    },
+    "K9": {
+      "preferred": "B",
+      "hz": "50Hz",
+      "kw": 46,
+      "earliest": 205,
+      "until": 355,
+      "canSelfS": 32
+    }
+  }
+}

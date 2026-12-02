@@ -1,0 +1,178 @@
+{
+  "events": [
+    {
+      "receivedAt": 69,
+      "device": "X",
+      "type": "location",
+      "payload": {
+        "location": "A",
+        "epoch": "x3",
+        "at": 67
+      }
+    },
+    {
+      "receivedAt": 78,
+      "device": "X",
+      "type": "plug",
+      "payload": {
+        "vessel": "K7",
+        "stage": "locked",
+        "v": 4,
+        "at": 76,
+        "berth": "A"
+      }
+    },
+    {
+      "receivedAt": 88,
+      "device": "X",
+      "type": "output",
+      "payload": {
+        "vessel": "K7",
+        "hz": "50Hz",
+        "kw": [
+          46,
+          49
+        ],
+        "at": 87,
+        "v": 4
+      }
+    },
+    {
+      "receivedAt": 93,
+      "device": "K7",
+      "type": "transfer",
+      "payload": {
+        "stage": "shore-active",
+        "cabinet": "X",
+        "v": 4,
+        "at": 90
+      }
+    },
+    {
+      "receivedAt": 121,
+      "device": "dock",
+      "type": "loan-request",
+      "payload": {
+        "cabinet": "X",
+        "target": "B",
+        "currentVessel": "K7",
+        "latest": 198
+      }
+    },
+    {
+      "receivedAt": 132,
+      "device": "Y",
+      "type": "plug",
+      "payload": {
+        "vessel": "K7",
+        "stage": "locked",
+        "v": 7,
+        "at": 131,
+        "berth": "A"
+      }
+    },
+    {
+      "receivedAt": 138,
+      "device": "F",
+      "type": "battery-limit",
+      "payload": {
+        "kw": [
+          92,
+          102
+        ],
+        "at": 137
+      }
+    },
+    {
+      "receivedAt": 145,
+      "device": "X",
+      "type": "link",
+      "payload": {
+        "state": "offline",
+        "at": 145
+      }
+    },
+    {
+      "receivedAt": 149,
+      "device": "K7",
+      "type": "transfer",
+      "payload": {
+        "stage": "self-accepted",
+        "cabinet": "X",
+        "v": 4,
+        "at": 147
+      }
+    },
+    {
+      "receivedAt": 159,
+      "device": "X",
+      "type": "plug",
+      "payload": {
+        "vessel": "K7",
+        "stage": "open",
+        "v": 3,
+        "at": 68,
+        "berth": "A"
+      }
+    },
+    {
+      "receivedAt": 173,
+      "device": "K7",
+      "type": "transfer",
+      "payload": {
+        "stage": "self-active",
+        "cabinet": "X",
+        "v": 4,
+        "at": 158
+      }
+    },
+    {
+      "receivedAt": 179,
+      "device": "X",
+      "type": "plug",
+      "payload": {
+        "vessel": "K7",
+        "stage": "open",
+        "v": 4,
+        "at": 169,
+        "berth": "A"
+      }
+    },
+    {
+      "receivedAt": 194,
+      "device": "X",
+      "type": "location",
+      "payload": {
+        "location": "B",
+        "epoch": "x4",
+        "at": 190
+      }
+    },
+    {
+      "receivedAt": 207,
+      "device": "X",
+      "type": "output",
+      "payload": {
+        "vessel": "K8",
+        "hz": "60Hz",
+        "kw": [
+          55,
+          59
+        ],
+        "at": 206,
+        "v": 5
+      }
+    },
+    {
+      "receivedAt": 211,
+      "device": "K8",
+      "type": "transfer",
+      "payload": {
+        "stage": "shore-active",
+        "cabinet": "X",
+        "v": 5,
+        "at": 208
+      }
+    }
+  ]
+}
